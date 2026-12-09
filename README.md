@@ -21,7 +21,7 @@ Food at home	- Series ID CUSR0000SAF11
 
 Rent	- Series ID CUSR0000SEHA
 
-Medical care	- Series ID CUSR0000SAM
+Medical care	- Series ID CPIMEDSL
 
 Gasoline	- Series ID CUSR0000SETB01
 
